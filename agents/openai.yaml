@@ -1,0 +1,4 @@
+interface:
+  display_name: "寺院讲解框架"
+  short_description: "把寺院逐字稿与游览资料整理成可复用讲解框架和导览提纲"
+  default_prompt: "Use $introduce-temple to turn these temple notes into a route-based introduction and reusable analysis framework."
